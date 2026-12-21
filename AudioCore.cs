@@ -7,9 +7,9 @@ namespace AudioCore
 {
     public class AudioCoreMain : MelonPlugin
     {
-        public static string DataPath = "tld_Data\\";
+        public static string DataPath = "tld_Data/";
         public static string AssetFile = "globalgamemanagers";
-        public static string PluginsPath = "Plugins\\";
+        public static string PluginsPath = "Plugins/";
 
         public static bool enableAudio = true;
 
